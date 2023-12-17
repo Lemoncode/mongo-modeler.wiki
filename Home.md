@@ -23,5 +23,7 @@ En principio no vamos apoyarnos en librerías de componentes (lo que se va a usa
 ## Export
 
 A nivel de export hay que hacer varias tareas de investigación:
-  - Exportar el canvas a SVG (eso debería ser directo ya que vamos a trabajar con SVG).
+  - Exportar el canvas a SVG y download (eso debería ser directo ya que vamos a trabajar con SVG).
+  - Exportar el canvas a PNG y download (ver como hacer esto).
+  - Exportar el canvas un MongoSchema (aquí podríamos utilizar EJS)
   
