@@ -5,3 +5,23 @@ En esta wiki vamos a dar las pautas para la implementación del proyecto.
 [Prototipo baja fidelidad MVP](./prototipo)
 
 [Estrctura proyecto](./estructura-proyecto)
+
+
+# Casos para arrancar
+
+## Aplicación
+
+En principio no vamos apoyarnos en librerías de componentes (lo que se va a usar es básico), tenemos que:
+  - Dar una solución para mostrar diálogos modales.
+  - Componentizar algunos componentes básicos (input, combobox).
+  - Crear una talba con comandos (de nota sería usar drag and drop para mover filas, pero eso lo dejamos para más adelante).
+  - Dar solución para tematizado modo claro y oscuro.
+  - Elegir librería de iconos y montar unos botones de tipo toolbar que vayan bien.
+
+## Diagrama
+
+## Export
+
+A nivel de export hay que hacer varias tareas de investigación:
+  - Exportar el canvas a SVG (eso debería ser directo ya que vamos a trabajar con SVG).
+  
