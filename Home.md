@@ -20,6 +20,17 @@ En principio no vamos apoyarnos en librerías de componentes (lo que se va a usa
 
 ## Diagrama
 
+- Establecer canvas SVG (ahí alguna prueba hecha sacar método definitivo).
+- Establecer componente tabla básico, dos rectangulos con drag & drop.
+- Establecer campos con subcampos (drilldown (ahí prueba técnica hecha sacar forma definitivo).
+- Alinear campos fila
+- Permitir que una tabla crezca a lo ancho
+
+## Edición
+
+- Formulario creación / edición relación.
+- Formulario creación / edición table (ahí prueba hecha, sacar definitivo)
+
 ## Export
 
 A nivel de export hay que hacer varias tareas de investigación:
