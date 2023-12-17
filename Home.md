@@ -17,6 +17,8 @@ En principio no vamos apoyarnos en librerías de componentes (lo que se va a usa
   - Crear una talba con comandos (de nota sería usar drag and drop para mover filas, pero eso lo dejamos para más adelante).
   - Dar solución para tematizado modo claro y oscuro.
   - Elegir librería de iconos y montar unos botones de tipo toolbar que vayan bien.
+  - Edición tabla y relación doble click.
+  - Selección objeto (simple), selección una tabla, selección una relación y lo puedo borrar
 
 ## Diagrama
 
