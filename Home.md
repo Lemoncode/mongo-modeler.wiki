@@ -24,6 +24,7 @@ En principio no vamos apoyarnos en librerías de componentes (lo que se va a usa
 - Establecer componente tabla básico, dos rectangulos con drag & drop.
 - Establecer campos con subcampos (drilldown (ahí prueba técnica hecha sacar forma definitivo).
 - Alinear campos fila
+- Pintar relaciones y redibujo (de momento directo más adelante, calculo de paths)
 - Permitir que una tabla crezca a lo ancho
 
 ## Edición
