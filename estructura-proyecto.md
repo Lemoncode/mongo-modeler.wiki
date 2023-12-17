@@ -11,6 +11,7 @@ src
 │   └── diagram
 │
 ├── core
+│   └── providers
 │
 ├── pods
 │   ├── toolbar
