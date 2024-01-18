@@ -7,6 +7,17 @@ En esta wiki vamos a dar las pautas para la implementación del proyecto.
 [Estructura proyecto](./estructura-proyecto)
 
 
+# Road to MVP
+
+Missing:
+- Select a given relation or table.
+- Remove a given relation or table.
+- Load / Save
+- Edit Relation
+
+Nice to have
+- Undo/Redo
+
 # Casos para arrancar
 
 ## Aplicación
