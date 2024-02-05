@@ -5,7 +5,7 @@ In this wiki, we are going to provide the guidelines for the project implementat
 
 [Low fidelity prototype](./prototype)
 
-[project structure](./project structure)
+[project structure](./project-structure)
 
 
 # Road to MVP
