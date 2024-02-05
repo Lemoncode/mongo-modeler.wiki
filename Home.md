@@ -3,7 +3,7 @@
 
 In this wiki, we are going to provide the guidelines for the project implementation.
 
-[Low fidelity prototype](./prototipo)
+[Low fidelity prototype](./prototype)
 
 [project structure](./estructura-proyecto)
 
