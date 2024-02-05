@@ -1,6 +1,6 @@
-# Estructura del proyecto
+# Project structure
 
-Para la estructura de proyecto vamos a seguir la aproximación de pods:
+For the project structure, we are going to follow the pods approach:
 
 ```
 src
