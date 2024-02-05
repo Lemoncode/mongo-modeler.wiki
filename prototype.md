@@ -1,26 +1,26 @@
 
-# Página principal
+# Main Page
 
 
 ![home](https://github.com/Lemoncode/mongo-modeler/assets/1457912/29fff1bf-f24d-483b-a6c3-48cb40d95d67)
 
 
-# Detalle Selección tabla
+# Table selection
 
-![seleccion-tabla](https://github.com/Lemoncode/mongo-modeler/assets/1457912/f7cc2ca8-0784-4bf5-979f-278bd053e2b2)
-
-
-# Detalle Selección relación
-
-![seleccion-relacion](https://github.com/Lemoncode/mongo-modeler/assets/1457912/188c8c31-0e75-45df-9645-48d0393cd50a)
+![select-table](https://github.com/Lemoncode/mongo-modeler/assets/1457912/f7cc2ca8-0784-4bf5-979f-278bd053e2b2)
 
 
-# Edit Tabla
+# Relation selection
 
-![edit-tabla](https://github.com/Lemoncode/mongo-modeler/assets/1457912/573a0277-c63c-4463-a6a8-9f41507770de)
+![select-relation](https://github.com/Lemoncode/mongo-modeler/assets/1457912/188c8c31-0e75-45df-9645-48d0393cd50a)
 
 
-# Edit Relacion
+# Edit Table
+
+![edit-table](https://github.com/Lemoncode/mongo-modeler/assets/1457912/573a0277-c63c-4463-a6a8-9f41507770de)
+
+
+# Edit Relation
 
 ![edit-relation](https://github.com/Lemoncode/mongo-modeler/assets/1457912/292e6942-3b7a-4844-a913-74939bf430ab)
 
