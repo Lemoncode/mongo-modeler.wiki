@@ -1,10 +1,11 @@
 # Mongo Modeler Wiki
 
-En esta wiki vamos a dar las pautas para la implementación del proyecto.
 
-[Prototipo baja fidelidad MVP](./prototipo)
+In this wiki, we are going to provide the guidelines for the project implementation.
 
-[Estructura proyecto](./estructura-proyecto)
+[Low fidelity prototype](./prototipo)
+
+[project structure](./estructura-proyecto)
 
 
 # Road to MVP
@@ -18,42 +19,45 @@ Missing:
 Nice to have
 - Undo/Redo
 
-# Casos para arrancar
+# Issues to get started
 
-## Aplicación
+## Application
 
-En principio no vamos apoyarnos en librerías de componentes (lo que se va a usar es básico), tenemos que:
-  - Dar una solución para mostrar diálogos modales.
-  - Componentizar algunos componentes básicos (input, combobox).
-  - Crear una talba con comandos (de nota sería usar drag and drop para mover filas, pero eso lo dejamos para más adelante).
-  - Dar solución para tematizado modo claro y oscuro.
-  - Elegir librería de iconos y montar unos botones de tipo toolbar que vayan bien.
-  - Edición tabla y relación doble click.
-  - Selección objeto (simple), selección una tabla, selección una relación y lo puedo borrar
 
-## Diagrama
+Initially, we are not going to rely on component libraries (what we are going to use is basic), we have to:
 
-- Establecer canvas SVG (ahí alguna prueba hecha sacar método definitivo).
-- Establecer componente tabla básico, dos rectangulos con drag & drop.
-- Establecer campos con subcampos (drilldown (ahí prueba técnica hecha sacar forma definitivo).
-- Alinear campos fila
-- Pintar relaciones y redibujo (de momento directo más adelante, calculo de paths)
-- Permitir que una tabla crezca a lo ancho
+- Provide a solution for displaying modal dialogs.
+- Componentize some basic components (input, combobox).
+- Create a table with commands (it would be ideal to use drag and drop to move rows, but we will leave that for later).
+- Provide a solution for theming in light and dark mode.
+- Choose an icon library and set up some toolbar-type buttons that fit well.
+- Table editing and double-click relationship.
+- Object selection (simple), select a table, select a relationship and I can delete it.
 
-## Edición
+## Diagram
 
-- Formulario creación / edición relación.
-- Formulario creación / edición table (ahí prueba hecha, sacar definitivo)
+- Set up SVG canvas (there's some testing done, derive the definitive method).
+- Establish basic table component, two rectangles with drag & drop.
+- Establish fields with subfields (drilldown (there's technical testing done, derive the definitive form).
+- Align fields in a row.
+- Paint relationships and redraw (for now directly, later on, path calculation).
+- Allow a table to grow wider.
+
+## Edition
+
+- Form for creating/editing a relationship.
+- Form for creating/editing a table (there's testing done, derive the definitive version).
 
 ## Export
 
-A nivel de export hay que hacer varias tareas de investigación:
-  - Exportar el canvas a SVG y download (eso debería ser directo ya que vamos a trabajar con SVG).
-  - Exportar el canvas a PNG y download (ver como hacer esto).
-  - Exportar el canvas un MongoSchema (aquí podríamos utilizar EJS)
+At the export level, several research tasks need to be conducted:
+
+- Export the canvas to SVG and download (this should be straightforward since we are going to work with SVG).
+- Export the canvas to PNG and download (look into how to do this).
+- Export the canvas to a MongoSchema (here we could use EJS).
 
 
 # UI
 
-Iconos: https://yesicon.app/ph?s=light
+Icons: https://yesicon.app/ph?s=light
   
