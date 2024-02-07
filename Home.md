@@ -7,6 +7,8 @@ In this wiki, we are going to provide the guidelines for the project implementat
 
 [project structure](./project-structure)
 
+[Github Branches](./Branches)
+
 
 # UI
 
