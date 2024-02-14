@@ -5,4 +5,4 @@ Initial Basic Release
 # Version 0.9
 
 - Added not null attribute to fields.
-- Added Export Mongo Schema option (check [this wiki page](../Export-and-apply-Mongo-Schema)) 
+- Added Export Mongo Schema option (check [this wiki page](./Export-and-apply-Mongo-Schema)) 
