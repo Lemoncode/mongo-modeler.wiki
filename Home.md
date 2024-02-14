@@ -21,4 +21,8 @@ Icons: https://yesicon.app/ph?s=light
 # Version Log
 
 [Version history](./version-history)
+
+# Mongo Schema
+
+[How to export and apply the designed Mongo Schema](./Export-and-apply-Mongo-Schema)
   
