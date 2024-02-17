@@ -6,5 +6,5 @@ Initial Basic Release
 
 - Added not null attribute to fields.
 - Added Export Mongo Schema option (check [this wiki page](./Export-and-apply-Mongo-Schema)) 
-
-- Export collapse all fields or not option.
+- Export to SVG or PNG, added option to  expand all fields on export or keep them as they are on the canvas at that moment.
+- Added keyboard shortcuts to commands toolbar.
