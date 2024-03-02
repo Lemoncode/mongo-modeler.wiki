@@ -2,7 +2,7 @@
 
 Initial Basic Release
 
-# Version 0.5
+# [Coming soon...] Version 0.5 
 
 - Added not null attribute to fields.
 - Added Export Mongo Schema option (check [this wiki page](./Export-and-apply-Mongo-Schema)).
