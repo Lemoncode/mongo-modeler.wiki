@@ -14,4 +14,5 @@ Initial Basic Release
 
 - The tool now is accessible to blind users"
 - Local Storage Autosave.
+- You can install the tool on your desktop (PWA).
 
